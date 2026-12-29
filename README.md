@@ -1,7 +1,13 @@
 # 🌱 Smart Garden with Solar Tracker
 
 Alat kebun berbasis **Arduino Uno** yang menyiram tanaman secara otomatis saat tanah kering, sekaligus menggerakkan panel surya mengikuti arah cahaya.
+## Foto alat
 
+![Alat smart garden](foto-alat.jpg)
+
+## Demo solar tracker
+
+![Demo solar tracker](demo-tracker.gif)
 ## Fitur
 
 - Penyiraman otomatis berdasarkan kelembapan tanah: mulai di bawah 35%, berhenti di 60%
